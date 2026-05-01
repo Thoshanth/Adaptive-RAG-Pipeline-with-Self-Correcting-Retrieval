@@ -107,7 +107,7 @@ if __name__ == "__main__":
    NVIDIA_EMBEDDING_MODEL=nvidia/llama-nemotron-embed-1b-v2
    VALKEY_HOST=localhost
    VALKEY_PORT=6379
-   VALKEY_DB=0
+   VALKEY_DB=1
    VALKEY_PASSWORD=
    CONFIDENCE_THRESHOLD=0.40
    MAX_REWRITE_ATTEMPTS=1

@@ -19,7 +19,7 @@ services:
       - key: VALKEY_PORT
         value: 6379
       - key: VALKEY_DB
-        value: 0
+        value: 1
       - key: VALKEY_PASSWORD
         value: ""
       - key: CONFIDENCE_THRESHOLD
