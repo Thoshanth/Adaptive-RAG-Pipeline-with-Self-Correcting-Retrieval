@@ -426,6 +426,6 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ⭐ Star this repo if you find it useful!
 
-[Live Demo](https://adaptive-rag-production-9633.up.railway.app/docs) • [Report Bug](../../issues) • [Request Feature](../../issues) • [Documentation](docs/)
+[Live Demo](https://adaptive-rag-production-9633.up.railway.app/docs) • [Report Bug](https://github.com/Thoshanth/Adaptive-RAG-Pipeline-with-Self-Correcting-Retrieval/issues) • [Request Feature](https://github.com/Thoshanth/Adaptive-RAG-Pipeline-with-Self-Correcting-Retrieval/issues)
 
 </div>
