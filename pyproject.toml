@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptive-rag"
+version = "1.0.0"
+description = "Adaptive RAG Pipeline with Self-Correcting Retrieval using NVIDIA AI"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "Galactix AI Engineering", email = "engineering@galactix.ai"}
+]
+
+dependencies = [
+    "fastapi>=0.111.0",
+    "uvicorn[standard]>=0.30.0",
+    "openai>=1.35.0",
+    "valkey>=6.0.0",
+    "redis>=5.0.7",
+    "numpy>=1.26.4",
+    "rank-bm25>=0.2.2",
+    "langchain>=0.2.6",
+    "sentence-transformers>=3.0.1",
+    "prometheus-client>=0.20.0",
+    "pydantic-settings>=2.3.1",
+    "python-dotenv>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.2",
+    "pytest-asyncio>=0.23.7",
+    "pytest-cov>=5.0.0",
+    "black>=24.4.2",
+    "ruff>=0.4.8",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+
+[tool.black]
+line-length = 100
+target-version = ['py311']
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

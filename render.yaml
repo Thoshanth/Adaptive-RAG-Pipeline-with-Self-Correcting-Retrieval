@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: adaptive-rag
+    env: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: NVIDIA_API_KEY
+        sync: false
+      - key: NVIDIA_BASE_URL
+        value: https://integrate.api.nvidia.com/v1
+      - key: NVIDIA_LLM_MODEL
+        value: nvidia/nemotron-mini-4b-instruct
+      - key: NVIDIA_EMBEDDING_MODEL
+        value: nvidia/llama-nemotron-embed-1b-v2
+      - key: NVIDIA_RERANKER_MODEL
+        value: nvidia/llama-nemotron-rerank-1b-v2
+      - key: VALKEY_HOST
+        value: localhost
+      - key: VALKEY_PORT
+        value: 6379
+      - key: VALKEY_DB
+        value: 0
+      - key: VALKEY_PASSWORD
+        value: ""
+      - key: CONFIDENCE_THRESHOLD
+        value: 0.40
+      - key: MAX_REWRITE_ATTEMPTS
+        value: 1
+      - key: CHUNK_SIZE
+        value: 512
+      - key: CHUNK_OVERLAP
+        value: 64
+      - key: TOP_K_RETRIEVAL
+        value: 8
+      - key: TOP_K_FINAL
+        value: 3
+      - key: API_HOST
+        value: 0.0.0.0
+      - key: API_PORT
+        value: 10000
+      - key: LOG_LEVEL
+        value: INFO
