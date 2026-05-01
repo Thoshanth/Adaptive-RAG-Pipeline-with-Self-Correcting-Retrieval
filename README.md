@@ -6,10 +6,11 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.111+-green.svg)
 ![NVIDIA](https://img.shields.io/badge/NVIDIA-AI-76B900.svg)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Status](https://img.shields.io/badge/Status-Live-success.svg)
 
 **A production-grade RAG system that doesn't blindly trust what it retrieves**
 
-[Features](#-features) • [Quick Start](#-quick-start) • [Demo](#-demo) • [Documentation](#-documentation) • [Deploy](#-deployment)
+🌐 **[Live Demo](https://adaptive-rag-production-9633.up.railway.app/docs)** • [Features](#-features) • [Quick Start](#-quick-start) • [Documentation](#-documentation) • [Deploy](#-deployment)
 
 </div>
 
@@ -59,8 +60,8 @@ Unlike traditional RAG systems that blindly trust retrieved results, this system
 ### 1. Clone & Setup
 
 ```bash
-git clone <your-repo-url>
-cd adaptive-rag
+git clone https://github.com/Thoshanth/Adaptive-RAG-Pipeline-with-Self-Correcting-Retrieval.git
+cd Adaptive-RAG-Pipeline-with-Self-Correcting-Retrieval
 
 # Windows
 scripts\start_no_docker.bat
@@ -106,6 +107,15 @@ python scripts/test_direct_query.py
 
 ## 📊 Demo
 
+### 🌐 Try It Live
+
+**Live API:** https://adaptive-rag-production-9633.up.railway.app/docs
+
+Click "Try it out" and test with these queries:
+- `"What is machine learning?"`
+- `"Explain supervised learning"`
+- `"What are AI applications?"`
+
 ### Example Query
 
 **Input:**
@@ -132,6 +142,13 @@ python scripts/test_direct_query.py
   "hallucination_flags": [],
   "grounded": true
 }
+```
+
+**Test with cURL:**
+```bash
+curl -X POST "https://adaptive-rag-production-9633.up.railway.app/query" \
+  -H "Content-Type: application/json" \
+  -d '{"query": "What is machine learning?"}'
 ```
 
 ### System Flow
@@ -339,22 +356,40 @@ Uses retrieval scores as a proxy for relevance (no LLM calls):
 
 ## 🚀 Deployment
 
+### 🌐 Live Demo
+
+**Production Instance:** https://adaptive-rag-production-9633.up.railway.app
+
+- **API Docs:** https://adaptive-rag-production-9633.up.railway.app/docs
+- **Health Check:** https://adaptive-rag-production-9633.up.railway.app/health
+- **GitHub Repo:** https://github.com/Thoshanth/Adaptive-RAG-Pipeline-with-Self-Correcting-Retrieval
+- **Try it now:** Open the docs and test with query: `"What is machine learning?"`
+
+### Deploy Your Own (Free 24/7)
+
 See **[DEPLOYMENT.md](DEPLOYMENT.md)** for detailed deployment instructions including:
-- Free 24/7 hosting options
+- Free 24/7 hosting options (Railway, Render, Fly.io)
 - Docker deployment
-- Cloud platforms (Railway, Render, Fly.io)
 - Environment configuration
 - Production best practices
+
+**Quick Deploy to Railway:**
+1. Push to GitHub
+2. Connect to Railway (https://railway.app)
+3. Add environment variables
+4. Deploy! (5 minutes total)
 
 ## 🤝 Contributing
 
 This is an internship project for Galactix AI Engineering. Contributions are welcome!
 
-1. Fork the repository
-2. Create a feature branch
+1. Fork the repository: https://github.com/Thoshanth/Adaptive-RAG-Pipeline-with-Self-Correcting-Retrieval
+2. Create a feature branch: `git checkout -b feature/amazing-feature`
 3. Make your changes
 4. Test thoroughly
-5. Submit a pull request
+5. Commit: `git commit -m 'Add amazing feature'`
+6. Push: `git push origin feature/amazing-feature`
+7. Open a Pull Request
 
 ## 📝 License
 
@@ -370,7 +405,8 @@ MIT License - see [LICENSE](LICENSE) file for details.
 ## 📞 Support
 
 - **Documentation**: Check the docs folder
-- **Issues**: Open a GitHub issue
+- **Issues**: [Open a GitHub issue](https://github.com/Thoshanth/Adaptive-RAG-Pipeline-with-Self-Correcting-Retrieval/issues)
+- **Live Demo**: https://adaptive-rag-production-9633.up.railway.app/docs
 - **Questions**: Review existing documentation first
 
 ## 🎓 Learn More
@@ -385,8 +421,11 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 **Built with ❤️ using NVIDIA AI, Valkey, and Python**
 
+### 🌐 Live Demo
+**Try it now:** https://adaptive-rag-production-9633.up.railway.app/docs
+
 ⭐ Star this repo if you find it useful!
 
-[Report Bug](../../issues) • [Request Feature](../../issues) • [Documentation](docs/)
+[Live Demo](https://adaptive-rag-production-9633.up.railway.app/docs) • [Report Bug](../../issues) • [Request Feature](../../issues) • [Documentation](docs/)
 
 </div>
